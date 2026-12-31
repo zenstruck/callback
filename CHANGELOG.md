@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## [v1.6.0](https://github.com/zenstruck/callback/releases/tag/v1.6.0)
+
+December 31st, 2026 - [v1.5.0...v1.6.0](https://github.com/zenstruck/callback/compare/v1.5.0...v1.6.0)
+
+* d7d53f1 minor: fix test deprecations (#11) by @kbond
+* 257fbeb fix(ci): add token by @kbond
+* 0e31542 chore(ci): fix by @kbond
+* 98ea0fd feat: require PHP 8+ (#10) by @kbond
+* c653822 ci: test on php 8.2 (#9) by @kbond
+
 ## [v1.5.0](https://github.com/zenstruck/callback/releases/tag/v1.5.0)
 
 August 31st, 2022 - [v1.4.2...v1.5.0](https://github.com/zenstruck/callback/compare/v1.4.2...v1.5.0)
